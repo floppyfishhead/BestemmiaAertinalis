@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+  --ink: #100d0d;
+  --paper: #f3e9dc;
+  --muted: #c2b2ab;
+  --red: #a4292d;
+  --rule: #3d2927;
+  --display: Georgia, 'Times New Roman', serif;
+}
+body { background: var(--ink); color: var(--paper); font-family: system-ui, sans-serif; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+main:focus { outline: none; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid #ff9c91; outline-offset: 5px; }
+.skip { position: absolute; z-index: 5; left: 1rem; top: 1rem; background: var(--paper); color: var(--ink); padding: .65rem 1rem; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.site-header { background: #120e0e; border-bottom: 1px solid var(--rule); padding: 1.25rem 0; }
+.brand { font: bold 1.05rem var(--display); letter-spacing: .09em; text-transform: uppercase; text-decoration: none; }
+.site-header nav a { font-size: .875rem; font-weight: 650; text-decoration: none; padding-block: .25rem; color: var(--muted); border-bottom: 2px solid transparent; }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--paper); border-bottom-color: #df5d55; }
+.hero { min-height: clamp(35rem, 75svh, 53rem); display: grid; align-items: center; border-bottom: 1px solid #6a312d; background: linear-gradient(90deg,#100d0df5 0%,#100d0db0 28%,#100d0d16 67%), linear-gradient(0deg,#100d0d 0%,transparent 36%), url('/ruined-cathedral.png') 64% center / cover no-repeat; }
+.hero-content { padding-block: 5rem; }
+.eyebrow { color: #ff9c91; text-transform: uppercase; letter-spacing: .32em; font-weight: 750; font-size: .875rem; margin-bottom: 1.35rem; }
+h1, h2 { font-family: var(--display); }
+.hero h1 { font-weight: 700; font-size: clamp(2.6rem, 9vw, 9.2rem); text-transform: uppercase; letter-spacing: -.055em; line-height: .86; margin: 0; text-shadow: 0 .1em .35em #120808; }
+.hero h1 span { display: block; color: #e5a19a; margin-top: .13em; }
+.hero-actions { margin-top: 2.5rem; }
+.btn { border-radius: 0; padding: .75rem 1.15rem; font-weight: 700; }
+.btn-blood { --bs-btn-color: #fff5ef; --bs-btn-bg: #a4292d; --bs-btn-border-color: #be4244; --bs-btn-hover-color: white; --bs-btn-hover-bg: #842125; --bs-btn-hover-border-color: #f2887d; --bs-btn-active-color: white; --bs-btn-active-bg: #701a1e; --bs-btn-active-border-color: #f2887d; --bs-btn-focus-shadow-rgb: 255, 156, 145; }
+.btn-ash { --bs-btn-color: var(--paper); --bs-btn-bg: #180f10cc; --bs-btn-border-color: #aa837e; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #352122; --bs-btn-hover-border-color: #eeafa7; --bs-btn-active-color: white; --bs-btn-active-bg: #382425; --bs-btn-active-border-color: #eeafa7; --bs-btn-focus-shadow-rgb: 255, 156, 145; }
+.home-shows { padding: 3rem 0 3.5rem; }
+.home-shows h2, .panel h2 { font-weight: 700; }
+.home-shows p, .panel p { color: var(--muted); }
+.text-link { color: #ff9c91; text-underline-offset: .25em; }
+.text-link:hover { color: var(--paper); }
+.site-footer { border-top: 1px solid var(--rule); color: var(--muted); padding-block: 1.4rem; font-size: .875rem; }
+.interior { padding-block: clamp(3rem, 9vw, 7rem); background: linear-gradient(180deg,#281514 0%,var(--ink) 26rem); }
+.interior h1 { font-size: clamp(2.6rem, 7vw, 6.5rem); letter-spacing: -.05em; font-weight: bold; margin-bottom: 1.6rem; }
+.interior-content { max-width: 55rem; }
+.panel, .show-row { background: #181212; border: 1px solid var(--rule); border-left: 3px solid var(--red); padding: clamp(1.25rem, 4vw, 2.25rem); }
+.panel p:last-child { margin-bottom: 0; }
+.about-copy { white-space: pre-line; }
+.show-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .75rem; }
+.show-row time { color: #ff9c91; }
+@media (max-width: 575px) {
+  .hero { background-position: 68% center; background-image: linear-gradient(90deg,#100d0de0,#100d0d3b), linear-gradient(0deg,#100d0d,transparent 48%), url('/ruined-cathedral.png'); }
+  .container-xl { --bs-gutter-x: 2rem; }
+}
